@@ -2,7 +2,7 @@
 
 Automated VMware snapshot management for Windows patching workflows. Takes snapshots of VMs before patching begins, and cleans them up afterward.
 
-Designed to integrate with WSUS patch groups -- give it a group name and it snapshots every VM in that group, skipping physical servers and VMs that already have snapshots.
+Designed to integrate with WSUS patch groups - give it a group name and it snapshots every VM in that group, skipping physical servers and VMs that already have snapshots.
 
 ## Scripts
 
@@ -65,7 +65,7 @@ Processing snapshots...
   OK: WEBSERVER01
   SKIP (existing snapshot): APPSERVER03
   SKIP (not a VM): PHYSICALHOST07.corp.local
-  FAIL: DVLSERVER02 -- Insufficient disk space on datastore
+  FAIL: DVLSERVER02 - Insufficient disk space on datastore
 
 --- Summary ---
 Snapshotted     : 19
